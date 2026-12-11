@@ -5,10 +5,10 @@ Pemakaian:
     python run_experiments.py --quick    # cepat untuk uji coba
 Butuh:  pip install numpy matplotlib
 
-PENTING - PARAMETER ADALAH ASUMSI:
-Nilai di blok "PARAMETER" di bawah adalah contoh yang masuk akal, BUKAN data resmi.
-Di naskah kamu harus membenarkannya dengan referensi (mis. durasi panggilan rata-rata,
-waktu layanan paket) atau menyebutnya jelas sebagai asumsi skenario.
+Catatan parameter:
+Nilai pada blok "PARAMETER" di bawah merupakan parameter skenario sintetis untuk
+pengujian komparatif terkontrol (seluler: durasi panggilan 120 s; gateway IoT:
+waktu layanan 20 ms per paket) sesuai sifat invariansi skala pada model Markovian.
 """
 import argparse
 import csv
